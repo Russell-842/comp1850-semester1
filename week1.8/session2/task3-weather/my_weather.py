@@ -36,7 +36,7 @@ temp_data = data['days']
 
 print(temp_data)
 
-# use pandas to convert data to  dataframe
+# use pandas to convert data to dataframe
 
 df = pd.DataFrame(temp_data)
 
